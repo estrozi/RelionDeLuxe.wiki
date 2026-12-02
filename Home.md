@@ -2,7 +2,7 @@
 
 Welcome to the RelionDeLuxe wiki!
 
-![A rally car running to the left and a Grand Luxe car running to the right](imgs/Relion_and_RelionDeLuxe.png)
+![A rally car running to the left and a Grand Luxe car running to the right](https://github.com/estrozi/RelionDeLuxe/blob/9b3b4ebf869c29f36fced1c04b19088634f8910b/imgs/Relion_and_RelionDeLuxe.png)
 
 In September 16th 2026 I wrote this to a LLM:
 
